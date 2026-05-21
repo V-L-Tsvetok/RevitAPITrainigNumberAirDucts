@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Program Files\RevitAPITrainig\RevitAPITrainigNumberAirDucts.dll"</Assembly>
+		<AddInId>24009DA5-0198-4596-9A10-2AACE10FC08E</AddInId>
+		<FullClassName>RevitAPITrainigNumberAirDucts.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Количество воздуховодов</Text>
+	</AddIn>
+</RevitAddIns>
